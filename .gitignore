@@ -1,0 +1,30 @@
+# Python runtime artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+~$*.xlsx
+
+# Private or generated project assets
+Material/
+result/
+archive/
+
+# Keep Data directory structure, but do not upload private data files.
+Data/**
+!Data/
+!Data/**/
+!Data/**/.gitkeep
